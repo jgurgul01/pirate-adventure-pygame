@@ -25,3 +25,4 @@ The game follows a pirate crew searching for a hidden island treasure. To unlock
 1. Install dependencies:
    ```bash
    pip install pygame
+> **Note:** Asset files (images/sprites) are omitted from this repository for licensing reasons. The codebase showcases the core game architecture, event loops, and collision mechanics.
